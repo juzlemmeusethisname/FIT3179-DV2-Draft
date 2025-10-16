@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Data Visualisation 2</title>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+
+  <script src="histogram.js"></script> 
+  <script src="homework_week_10.js"></script> 
+  <script src="homework_week_9.js"></script> 
+  <script src="heatmap.js"></script> 
+
+<style>
+  body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0 auto;
+    padding: 40px;
+    max-width: 1200px; 
+    width: 100%;
+    background: #f8fcff;
+  }
+
+  h1 {
+    margin-top: 0;
+    text-align: center;
+    font-family: Georgia, serif;
+  }
+
+  .intro-text {
+    text-align: center;
+    margin: 30px auto;
+    line-height: 1.6;
+    font-size: 14px;
+    max-width: 900px;
+  }
+
+  .chart-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    gap: 40px;
+    margin: 30px 0;
+    width: 100%;
+  }
+
+  .chart {
+    width: 90%;              
+    max-width: 1000px;      
+  }
+
+  .chart h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-bottom: 8px;
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .chart p {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: left;
+    line-height: 1.6;
+  }
+</style>
+  
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <h1> Global Book Ratings Dashboard </h1>
+    <p class="intro-text">This dashboard explores global reading behaviour and trends through book review data. It reveals how reader sentiment varies across countries, how publisher performance has evolved, which age groups read most actively, and how literary interests have shifted across decades. Together, these visuals illustrate the evolution of global reading culture over time and region.</p>
+  <div class="chart-container">
+  <div class="chart">
+    <h2>User Age Distribution</h2>
+    <p>This histogram shows that <b>most readers fall between the ages of 20 and 35</b>, making young adults the most active participants in online book reviewing platforms. Engagement <b>declines steadily with age</b>, particularly after 50, suggesting that older groups participate less in digital reading communities. The strong concentration of users in their 20s and early 30s reflects a <b>tech-savvy, digitally engaged demographic</b> driving modern reading trends. Lower participation among seniors may reflect <b>less digital adoption</b>, rather than less interest in reading itself.</p>
+    <div id="histogram_reader"></div>
+  </div>
+  
+  <div class="chart">
+    <h2>Top Publishers by Rating</h2>
+    <p>This chart tracks how <b>major publishers’ average ratings evolved from 1950 to 2010</b>. Early decades show <b>sharp fluctuations</b>, suggesting inconsistent publishing quality or limited reviewer participation. From the 1980s onward, ratings <b>stabilise between 7–8</b>, reflecting improved industry standards and broader readership. Occasional peaks, such as <b>“Perfect 10” ratings in the 1970s</b>, mark standout publications that resonated deeply with readers. By the 2000s, publisher lines <b>converge</b>, indicating a global levelling of quality standards. Overall, this chart captures the <b>publishing industry’s gradual move toward consistent quality and credibility</b> over time.</p>
+    <div id="publisher_chart"></div>
+  </div>
+  
+  <div class="chart">
+    <h2>Global Book Distribution Map</h2>
+    <p>Regions like <b>South America and Africa display higher average ratings</b>, indicating more active reviewing communities and engaged reading cultures. This reflects <b>consistent participation</b> and a strong sense of literary enthusiasm in these areas. In contrast, lighter regions such as <b>Australia and parts of Asia</b> may indicate fewer reviews or more critical readers. By comparing scores geographically, the map reveals <b>cultural differences in rating behaviour</b> and highlights where global reading communities are most vibrant. Some regions rate books <b>more leniently</b>, while others are <b>more critical</b>, showcasing distinct reading attitudes around the world.</p>
+    <div id="map_chart"></div>
+  </div>
+  
+  <div class="chart">
+    <h2>Genre Evolution Over Time</h2>
+    <p>This heat map illustrates how the <b>popularity of book genres has changed from the 1950s to the 2020s</b>. The darker shades in recent decades reveal an <b>expansion in global literary output</b>, driven by easier publishing, digitalisation, and globalisation. The rise of genres like <b>Business, Science, and Computers</b> shows growing interest in modern, knowledge-driven topics, while <b>traditional genres such as History and Religion</b> remain stable but less dominant. Some genres, like <b>Fiction</b>, maintain consistent popularity, reflecting <b>long-term reader loyalty</b>. Overall, this visualisation captures <b>how literary trends evolve alongside technological and cultural shifts</b>.</p>
+    <div id="heatmap_reader"></div>
+  </div>
+  </div>
+</div>
+</body>
+</html>
